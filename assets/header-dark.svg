@@ -27,7 +27,7 @@
   <!-- Typography (system font stack for GitHub CSP compatibility) -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
     <text x="48" y="61" font-size="27" font-weight="700" fill="#f0f6fc" letter-spacing="-0.4">Francesco Mazzurana</text>
-    <text x="48" y="90" font-size="15.5" font-weight="500" fill="#c9d1d9">B.Sc. in Computer Science<tspan fill="#c92a3e" font-weight="700">  ·  </tspan>University of Padova</text>
+    <text x="48" y="90" font-size="15.5" font-weight="500" fill="#c9d1d9">B.Sc. in Computer Science<tspan fill="#e55365" font-weight="700">  ·  </tspan>University of Padova</text>
     <text x="48" y="115" font-size="13" font-weight="400" fill="#8b949e">3rd Year Undergraduate   ·   Padova, Italy   ·   github.com/MaZzU05</text>
   </g>
 </svg>

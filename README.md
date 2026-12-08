@@ -25,14 +25,14 @@ Third-year **Computer Science** undergraduate at the **University of Padova (Uni
 
 ## Skills & Technologies
 
-**Core Foundations**
+### Core Foundations
 
 ![C++ (OOP, C++11/17)](https://img.shields.io/badge/C%2B%2B-OOP%20%C2%B7%20C%2B%2B11%2F17-1f2937?style=flat-square&logo=cplusplus&logoColor=white)
 ![Qt Widgets](https://img.shields.io/badge/Qt-Widgets-1f2937?style=flat-square&logo=qt&logoColor=white)
-![PostgreSQL & SQL](https://img.shields.io/badge/PostgreSQL-SQL%20%26%20Relational%20Design-1f2937?style=flat-square&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C-Procedural%20%26%20libpq-1f2937?style=flat-square&logo=c&logoColor=white)
+![PostgreSQL (SQL & Relational Design)](https://img.shields.io/badge/PostgreSQL-SQL%20%26%20Relational%20Design-1f2937?style=flat-square&logo=postgresql&logoColor=white)
+![C (Procedural & libpq)](https://img.shields.io/badge/C-Procedural%20%26%20libpq-1f2937?style=flat-square&logo=c&logoColor=white)
 
-**Currently Exploring & Coursework**
+### Currently Exploring & Coursework
 
 ![Web Accessibility (WCAG & Semantic HTML)](https://img.shields.io/badge/Web%20Accessibility-WCAG%20%26%20Semantic%20HTML-9B0014?style=flat-square&logo=w3c&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=white)
