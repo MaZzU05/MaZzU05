@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" aria-labelledby="banner-title-dark banner-desc-dark">
   <title id="banner-title-dark">Francesco Mazzurana — B.Sc. in Computer Science, University of Padua</title>
-  <desc id="banner-desc-dark">Profile header for Francesco Mazzurana, 3rd-year Computer Science student at the University of Padova (Padova, Italy).</desc>
+  <desc id="banner-desc-dark">Profile header for Francesco Mazzurana, 3rd-year Computer Science student at the University of Padua (Padua, Italy).</desc>
 
   <!-- Card background -->
   <rect x="1" y="1" width="838" height="148" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
