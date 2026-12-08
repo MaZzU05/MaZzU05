@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Francesco Mazzurana — B.Sc. in Computer Science at the University of Padova" src="./assets/header-light.svg" width="100%">
+  <img alt="Francesco Mazzurana — B.Sc. in Computer Science at the University of Padua" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p align="right"><sub><strong>English</strong> · <a href="./README.it.md" lang="it">Italiano</a></sub></p>
 
-Third-year **Computer Science** undergraduate at the **University of Padova (UniPD)**. I enjoy building well-structured software — from object-oriented desktop applications and relational databases to modern web interfaces crafted with particular attention to **web accessibility** and semantic design.
+Third-year **Computer Science** undergraduate at the **University of Padua (UniPD)**. I enjoy building well-structured software — from object-oriented desktop applications and relational databases to modern web interfaces crafted with particular attention to **web accessibility** and semantic design.
 
 ---
 
@@ -44,8 +44,5 @@ Third-year **Computer Science** undergraduate at the **University of Padova (Uni
 ![Python (Gurobi LP)](https://img.shields.io/badge/Python-gurobipy%20%28LP%29-334155?style=flat-square&logo=python&logoColor=white)
 
 <!--
-Optional contacts — uncomment and replace with your details whenever you want to display them:
-
----
-**Contact:** [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/) · [Email](mailto:your.email@example.com)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/dacompletare/) · [Email](mailto:dacompletare.email@example.com)
 -->
