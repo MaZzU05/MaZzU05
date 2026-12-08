@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" aria-labelledby="banner-title-light banner-desc-light">
+  <title id="banner-title-light">Francesco Mazzurana — B.Sc. in Computer Science, University of Padova</title>
+  <desc id="banner-desc-light">Profile header for Francesco Mazzurana, 3rd-year Computer Science student at the University of Padova (Padova, Italy).</desc>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="838" height="148" rx="12" fill="#fafafa" stroke="#e5e7eb" stroke-width="1.5"/>
+
+  <!-- Subtle right-side architectural dot motif -->
+  <g fill="#cbd5e1">
+    <circle cx="728" cy="48" r="2"/>
+    <circle cx="752" cy="48" r="2"/>
+    <circle cx="776" cy="48" r="2"/>
+    <circle cx="800" cy="48" r="2" fill="#9B0014" opacity="0.85"/>
+    <circle cx="728" cy="75" r="2"/>
+    <circle cx="752" cy="75" r="2"/>
+    <circle cx="776" cy="75" r="2" fill="#9B0014" opacity="0.45"/>
+    <circle cx="800" cy="75" r="2"/>
+    <circle cx="728" cy="102" r="2"/>
+    <circle cx="752" cy="102" r="2" fill="#9B0014" opacity="0.25"/>
+    <circle cx="776" cy="102" r="2"/>
+    <circle cx="800" cy="102" r="2"/>
+  </g>
+
+  <!-- UniPD crimson vertical accent bar -->
+  <rect x="28" y="34" width="4" height="82" rx="2" fill="#9B0014"/>
+
+  <!-- Typography (system font stack for GitHub CSP compatibility) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="48" y="61" font-size="27" font-weight="700" fill="#111827" letter-spacing="-0.4">Francesco Mazzurana</text>
+    <text x="48" y="90" font-size="15.5" font-weight="500" fill="#374151">B.Sc. in Computer Science<tspan fill="#9B0014" font-weight="700">  ·  </tspan>University of Padova</text>
+    <text x="48" y="115" font-size="13" font-weight="400" fill="#4b5563">3rd Year Undergraduate   ·   Padova, Italy   ·   github.com/MaZzU05</text>
+  </g>
+</svg>
